@@ -1,7 +1,7 @@
 # DaysMatter · 倒数日（Material You 改编版）
 
 基于 [devallever/DayMatter](https://github.com/devallever/DayMatter) 改编的倒数日应用。
-原项目（`DayMatterUI` 仓库名不存在，实为 `DayMatter`）依赖仓库外的本地模块、仓库外签名与已关闭的 jcenter/bintray，无法独立构建。
+原项目依赖仓库外的本地模块、仓库外签名与已关闭的 jcenter/bintray，无法独立构建。
 本版本在保留核心业务的前提下，用现代 Android 技术栈**完全重写**，可独立构建发行。
 
 ## 主要改动

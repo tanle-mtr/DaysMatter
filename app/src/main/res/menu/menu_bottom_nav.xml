@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_matters" android:icon="@drawable/ic_event" android:title="@string/tab_matters" />
+    <item android:id="@+id/nav_sorts" android:icon="@drawable/ic_category" android:title="@string/tab_sorts" />
+    <item android:id="@+id/nav_calc" android:icon="@drawable/ic_calculate" android:title="@string/tab_calc" />
+    <item android:id="@+id/nav_settings" android:icon="@drawable/ic_settings" android:title="@string/tab_settings" />
+</menu>

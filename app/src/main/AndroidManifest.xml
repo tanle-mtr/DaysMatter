@@ -1,55 +1,67 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.allever.daymatter">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
-    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
-    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
-    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.VIBRATE" />
 
     <application
-        android:name="com.allever.daymatter.MyApp"
+        android:name=".DayMatterApp"
         android:allowBackup="true"
-        android:icon="@drawable/ic_logo"
+        android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:supportsRtl="true"
-        android:theme="@style/FullScreenStyle">
-        <activity android:name="com.allever.daymatter.MainActivity"
-            android:screenOrientation="portrait">
+        android:theme="@style/Theme.DaysMatter">
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity android:name="com.allever.daymatter.ui.EditDayMatterActivity"
-            android:screenOrientation="portrait"/>
-        <activity android:name="com.allever.daymatter.ui.DayMatterDetailActivity"
-            android:screenOrientation="portrait"/>
-        <activity android:name="com.allever.daymatter.ui.ModifyDayMatterActivity"
-            android:screenOrientation="portrait"/>
-        <activity android:name="com.allever.daymatter.ui.SortListActivity"
-            android:screenOrientation="portrait"/>
-        <activity android:name="com.allever.daymatter.ui.AboutActivity"
-            android:screenOrientation="portrait"/>
+
+        <activity
+            android:name=".ui.EditMatterActivity"
+            android:exported="false"
+            android:label="@string/edit_matter"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.ReminderManageActivity"
+            android:exported="false"
+            android:label="@string/remind_manage_title" />
 
         <receiver
-            android:name="com.allever.daymatter.receiver.CurrentAlarmReceiver"
-            />
+            android:name=".reminder.BootReceiver"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.RECEIVE_BOOT_COMPLETED">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+            </intent-filter>
+        </receiver>
+
+        <!-- 桌面小组件 -->
         <receiver
-            android:name="com.allever.daymatter.receiver.BeforeAlarmReceiver"
-            />
+            android:name=".widget.DaysMatterWidgetProvider"
+            android:exported="false"
+            android:label="@string/widget_title">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info" />
+        </receiver>
 
-        <!-- 友盟 -->
-        <meta-data
-            android:name="UMENG_APPKEY"
-            android:value="5d959b3e0cafb2bb06000950"/>
-        <meta-data
-            android:name="UMENG_CHANNEL"
-            android:value="${UMENG_CHANNEL_VALUE}" />
-
-        <meta-data
-            android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="${ADMOB_APP_ID}"/>
+        <service
+            android:name=".widget.WidgetViewsService"
+            android:exported="false"
+            android:permission="android.permission.BIND_REMOTEVIEWS" />
     </application>
 
 </manifest>

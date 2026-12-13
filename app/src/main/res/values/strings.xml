@@ -1,92 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-	<string name="app_name">极简倒数日</string>
+    <string name="app_name">DaysMatter · 倒数日</string>
 
-	<string name="distance">距离</string>
-	<string name="has">还有</string>
-	<string name="sort">分类</string>
-	<string name="set_top">置顶</string>
-	<string name="repeat">重复</string>
-	<string name="end_date">结束时间</string>
-	<string name="save">保存</string>
-	<string name="end_date_title">结束时间</string>
-	<string name="life">生活</string>
-	<string name="no_repeat">不重复</string>
-	<string name="add_event">新增事件</string>
-	<string name="from">从</string>
-	<string name="begin">开始</string>
-	<string name="left">还有</string>
-	<string name="day_after">天之后</string>
-	<string name="day_before">天之前</string>
-	<string name="please_input_number">请输入数字开始计算</string>
-	<string name="delete">删除</string>
-	<string name="modify_day_matter">编辑事件</string>
-	<string name="add_sort">添加新分类</string>
-	<string name="modify_sort">修改分类名</string>
-	<string name="delete_sort">删除分类</string>
-	<string name="make_sure_delete_sort">确定删除该分类吗?</string>
+    <!-- 底部导航 -->
+    <string name="tab_matters">倒数日</string>
+    <string name="tab_sorts">分类</string>
+    <string name="tab_calc">计算</string>
+    <string name="tab_settings">设置</string>
 
-	<string name="sort_life">生活</string>
-	<string name="sort_work">工作</string>
-	<string name="sort_memory_day">纪念日</string>
-	<string name="no_day_matter">还没添加倒数日</string>
-	<string name="please_input_event_title">请输入标题</string>
+    <!-- 倒数日 -->
+    <string name="days_suffix">天</string>
+    <string name="days_today">就是今天</string>
+    <string name="label_upcoming">距离</string>
+    <string name="label_past">已经过去</string>
+    <string name="empty_title">还没有倒数日</string>
+    <string name="empty_subtitle">点按右下角 + 添加第一个重要日子</string>
+    <string name="add_matter">新增倒数日</string>
+    <string name="edit_matter">编辑倒数日</string>
+    <string name="matter_title_hint">给这个日子起个名字</string>
+    <string name="matter_note_hint">备注（可选）</string>
+    <string name="target_date">目标日期</string>
+    <string name="sort_label">分类</string>
+    <string name="repeat_label">重复</string>
+    <string name="pinned_label">置顶</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="ok">确定</string>
+    <string name="delete">删除</string>
+    <string name="delete_confirm">确定删除「%1$s」吗？</string>
+    <string name="saved">已保存</string>
+    <string name="deleted">已删除</string>
+    <string name="title_required">请输入标题</string>
 
-	<string name="monday">星期一</string>
-	<string name="tuesday">星期二</string>
-	<string name="wednesday">星期三</string>
-	<string name="thursday">星期四</string>
-	<string name="friday">星期五</string>
-	<string name="saturday">星期六</string>
-	<string name="sunday">星期日</string>
-	<string name="please_open_end_date_switch">先打开结束时间</string>
-	<string name="saving">正在保存...</string>
+    <!-- 分类 -->
+    <string name="sort_manage">分类管理</string>
+    <string name="add_sort">新增分类</string>
+    <string name="sort_name_hint">分类名称</string>
+    <string name="default_sort_cannot_edit">默认分类不可修改</string>
+    <string name="sort_has_matters">该分类下还有倒数日，请先移动或删除</string>
+    <string name="all_sort">全部</string>
 
-	<string name="target_date">目标日：</string>
-	<string name="all">全部</string>
-	<string name="please_choose_repeat_type">请选择重复类型</string>
+    <!-- 日期计算 -->
+    <string name="calc_title">日期计算器</string>
+    <string name="calc_start">开始日期</string>
+    <string name="calc_end">结束日期</string>
+    <string name="calc_result_hint">选择两个日期查看间隔</string>
+    <string name="calc_result">相隔 %1$d 天（约 %2$d 个月 / %3$d 年）</string>
+    <string name="calc_include_end">包含结束当天</string>
 
-	<string name="per_week_repeat">每周重复</string>
-	<string name="per_month_repeat">每月重复</string>
-	<string name="per_year_repeat">每年重复</string>
-	<string name="cancel">取消</string>
-	<string name="ok">确定</string>
+    <!-- 设置 -->
+    <string name="settings_title">设置</string>
+    <string name="theme_section">外观</string>
+    <string name="theme_follow_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="about_section">关于</string>
+    <string name="about_title">关于 DaysMatter</string>
+    <string name="about_version">版本 2.0.0</string>
+    <string name="about_desc">一款简洁优雅的倒数日应用，用 Material Design 3 重新设计。记录每一个值得期待的日子。</string>
+    <string name="about_author">基于 devallever/DayMatter 改编</string>
 
-	<string name="date_fromat_yyyy_mm_dd_common">yyyy-MM-dd</string>
+    <string name="repeat_none">不重复</string>
+    <string name="repeat_weekly">每周</string>
+    <string name="repeat_monthly">每月</string>
+    <string name="repeat_yearly">每年</string>
+    <string-array name="repeat_types">
+        <item>@string/repeat_none</item>
+        <item>@string/repeat_weekly</item>
+        <item>@string/repeat_monthly</item>
+        <item>@string/repeat_yearly</item>
+    </string-array>
 
-	<string name="already">已经</string>
-	<string name="please_choose_sort">请选择分类</string>
-	<string name="date_cal">日期计算器</string>
-	<string name="current_day_remind">当天提醒</string>
-	<string name="before_day_remind">前天提醒</string>
-	<string name="remind_setting">设置提醒方式</string>
+    <!-- 提醒 -->
+    <string name="remind_section">到点提醒</string>
+    <string name="remind_enabled">开启提醒</string>
+    <string name="remind_days_label">提前提醒</string>
+    <string name="remind_time_label">提醒时间</string>
+    <string name="remind_time_hint">点击选择时间</string>
+    <string name="remind_permission_title">需要通知权限</string>
+    <string name="remind_permission_msg">开启通知权限后，倒数日才能在到点时提醒你。</string>
+    <string name="remind_permission_granted">通知权限已开启</string>
+    <string name="remind_permission_denied">通知权限被拒绝，提醒可能无法送达</string>
+    <string name="remind_settings_desc">在编辑倒数日时开启「到点提醒」，即可设置提前天数与提醒时间。重复事件会自动为下一个周期安排提醒。</string>
+    <string name="remind_manage_title">提醒管理</string>
+    <string name="remind_manage_entry">查看 / 管理已排程提醒</string>
+    <string name="remind_manage_empty">还没有开启提醒的事件</string>
+    <string name="remind_manage_empty_sub">在编辑倒数日时打开「开启提醒」即可添加到这里</string>
+    <string name="remind_next_trigger">下次提醒：%1$s</string>
+    <string name="remind_no_trigger">已过期 / 无需提醒</string>
+    <string name="remind_turn_off">关闭提醒</string>
+    <string name="remind_turn_off_confirm">确定关闭「%1$s」的提醒吗？</string>
+    <string name="remind_resync">重新同步全部提醒</string>
+    <string name="remind_resynced">提醒已重新同步</string>
+    <string name="remind_item_summary">%1$s 提醒 · %2$02d:%3$02d</string>
+    <string name="remind_vibrate">振动提醒</string>
+    <string name="remind_ringtone">提醒铃声</string>
+    <string name="remind_ringtone_default">系统默认铃声</string>
+    <string name="remind_ringtone_picker_title">选择提醒铃声</string>
 
-	<string name="setting">设置</string>
-	<string name="calc">日历计算器</string>
-	<string name="matter">倒数日</string>
-
-	<string name="sort_list_menu_modify">修改</string>
-	<string name="sort_list_menu_delete">删除</string>
-
-	<string name="can_not_modify_default_sort">不能修改默认的分类</string>
-	<string name="can_not_delete_default_sort">不能删除默认的分类</string>
-
-	<string name="sort_manage">分类管理</string>
-
-	<!--  dialog -->
-	<string name="dialog_default_title">Title</string>
-	<string name="dialog_default_message">Message</string>
-	<string name="dialog_default_positive_text">@string/ok</string>
-	<string name="dialog_default_negative_text">@string/cancel</string>
-
-	<string name="about">关于</string>
-	<string name="support">支持我们</string>
-	<string name="about_right">版权所有@2018-2019 DayMatters保留所有权利</string>
-	<string name="feedback">反馈</string>
-	<string name="feed_back_subject">您的建议</string>
-	<string name="feed_back_content">我们很希望能得到您的建议：</string>
-	<string name="select_mail_app">请选择邮件类应用</string>
-	<string name="has_not_google_service">没安装谷歌服务</string>
-	<string name="privacy">隐私政策</string>
-
-
+    <!-- 桌面小组件 -->
+    <string name="widget_title">倒数日</string>
+    <string name="widget_desc">在桌面快速查看最近的倒数日</string>
+    <string name="widget_empty">还没有倒数日，点击打开添加</string>
+    <string name="widget_refresh">刷新</string>
+    <string name="widget_days">%1$d 天</string>
+    <string name="widget_today">今天</string>
+    <string-array name="remind_days_options">
+        <item>当天提醒</item>
+        <item>提前 1 天</item>
+        <item>提前 2 天</item>
+        <item>提前 3 天</item>
+        <item>提前 5 天</item>
+        <item>提前 7 天</item>
+        <item>提前 10 天</item>
+        <item>提前 14 天</item>
+        <item>提前 30 天</item>
+    </string-array>
+    <!-- 与 remind_days_options 顺序一一对应 -->
+    <integer-array name="remind_days_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>5</item>
+        <item>7</item>
+        <item>10</item>
+        <item>14</item>
+        <item>30</item>
+    </integer-array>
 </resources>
